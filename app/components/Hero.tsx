@@ -11,7 +11,7 @@ export default function Hero() {
       </h2>
 
       <p className="mt-4 text-purple-200">
-        Pedagoria | Finanças | Estutande de TI
+        Pedagogia | Finanças | Estutande de TI
       </p>
 
       <a
